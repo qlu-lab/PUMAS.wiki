@@ -11,12 +11,11 @@ Our data loads from a single file called "T0030_pruned.txt". Here is a screensho
 It seems like a lot, we only retrieve information 4 information directly from the data.
 ## Input Data
 We requires an input file in a form of csv including those values. The file name is T0030_pruned.txt in our case.
-
 | Parameter                   | Parameter Usage | Description                                                                  |
 |----------------------------|----------------|------------------------------------------------------------------------------|
-| Beta            |  data.real$Beta     | Beta value retrieved from input |
-| MAF         | data.real$EAF          |         |
-| Se              | data.real$SE        |                         |                                                    
+| Beta            |  data.real$Beta     |  Beta value retrieved from GWAS|
+| MAF         | data.real$EAF          |    Minor allele frequency retrieved from GWAS      |
+| Se              | data.real$SE        |       Standard Error  retrieved from GWAS             |                                         
 | Sample          |N.sample=766345 | Sample size that we are interested in |
 | Res_TildeRL         |results by FunII.TildeRL |   |
 | P-value        |--p_val | The cutoff value |
