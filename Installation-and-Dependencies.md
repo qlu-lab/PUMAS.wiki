@@ -3,6 +3,7 @@ The following R packages are required
 * Devtools
 * PRS-Fine-tuning (Our package)
 
+***
 If you don't have devtools installed, please install as following
 
 **Mac and Linux:**
