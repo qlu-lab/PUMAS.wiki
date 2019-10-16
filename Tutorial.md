@@ -1,4 +1,4 @@
-# A simple example demonstrated
+## A simple example demonstrated
 For simplicity, we automatically generate an example when you load the PRSfinetuning package. However, you can generate your own input file in any format to pass in for PRSfinetuning to analyze. In our tutorial, we combine all our commands into a single file called 'submit.R', we will give a introduction of each lines in this file to demonstrate how to use PRSfinetuning.
 
 ***
