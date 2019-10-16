@@ -9,8 +9,10 @@ This is the file that user needs to implement their own information, if you don'
 Our data loads from a single file called "T0030_pruned.txt". Here is a screenshot about how it looks like
 ![Test Image 4](https://github.com/qlu-lab/PRS-Fine-tuning/blob/master/PRS-Fine-tuning/img/input.png)
 It seems like a lot, we only retrieve information 4 information directly from the data.
+
 ## Input Data
 We requires an input file in a form of csv including those values. The file name is T0030_pruned.txt in our case.
+
 | Parameter                   | Parameter Usage | Description                                                                  |
 |----------------------------|----------------|------------------------------------------------------------------------------|
 | Beta            |  data.real$Beta     |  Beta value retrieved from GWAS|
@@ -19,6 +21,9 @@ We requires an input file in a form of csv including those values. The file name
 | Sample          |N.sample=766345 | Sample size that we are interested in |
 | Res_TildeRL         |results by FunII.TildeRL |   |
 | P-value        |--p_val | The cutoff value |
+
+The input line should be in /Your-Wokring-directory/PRS-Fine-tuning/input
+
 First, we load the entire dataframe and discard null value:
 
 ```
