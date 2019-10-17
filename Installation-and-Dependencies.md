@@ -1,7 +1,7 @@
 The following R packages are required
 
 * Devtools
-* PRS-Fine-tuning (Our package)
+* PUMAS (Our package)
 
 ***
 If you don't have devtools installed, please install as following
@@ -33,6 +33,6 @@ Downloading PRS-Fine-tuning on working directory
 
 In R, type the following command in console
 ```
-install_github("qlu-lab/PRS-Fine-tuning/PRS-Fine-tuning")
+install_github("qlu-lab/PUMAS")
 ```
 
