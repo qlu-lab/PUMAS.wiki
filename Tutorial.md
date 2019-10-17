@@ -4,7 +4,7 @@ For simplicity, we automatically generate an example when you load the PRSfinetu
 ***
 
 `Submit.R`
-This is the file that user needs to implement their own information, if you don't want to call the entire file, you can type in commands line by line.
+This is the file that users need to implement their own information, if you don't want to call the entire file, you can type in commands line by line.
 ### Loading data
 Our data loads from a single file called "T0030_pruned.txt". Here is a screenshot about how it looks like
 ![Test Image 4](https://github.com/qlu-lab/PRS-Fine-tuning/blob/master/PRS-Fine-tuning/img/input.png)
