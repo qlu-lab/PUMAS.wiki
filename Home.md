@@ -1,4 +1,4 @@
-Welcome to the PRS-Fine-tuning wiki!
+Welcome to the PUMAS!
 
 
 ## Project Overview
