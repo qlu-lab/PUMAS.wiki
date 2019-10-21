@@ -38,4 +38,4 @@ Finally, we can call `FunI.plot` to plot the graph for our result
 ```
 TRUE
 ```
-![Test Image 4](https://github.com/qlu-lab/PRS-Fine-tuning/blob/master/PRS-Fine-tuning/result/T0030_pruned.png)
+![Test Image 4](https://github.com/qlu-lab/PUMAS/blob/master/result/T0030_pruned.png)
