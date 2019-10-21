@@ -25,6 +25,10 @@ First, we load the entire dataframe and discard null value by passing in the fir
 ```
 "/Your-wokring-directory-to-input/"
 ```
+Then, we have one output_path as the second parameter
+```
+"/working-directory-to-output/T0030_pruned.png"
+```
 
 Then, we need beta value, MAF value, se value and sample size:
 ```
