@@ -5,7 +5,7 @@ For simplicity, we automatically generate an example when you load the PRSfinetu
 
 ### Loading data
 Our data loads from a single file called "T0030_pruned.txt". Here is a screenshot about how it looks like
-![Test Image 4](https://github.com/qlu-lab/PRS-Fine-tuning/blob/master/PRS-Fine-tuning/img/input.png)
+![Test Image 4](https://github.com/qlu-lab/PUMAS/blob/master/img/input.png)
 It seems like a lot, we only retrieve information 4 information directly from the data.
 
 ## Input Data
