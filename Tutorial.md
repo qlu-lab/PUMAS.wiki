@@ -18,12 +18,12 @@ We requires an input file in a form of csv including those values. The file name
 | Se              | data.real$SE        |       Standard Error  retrieved from GWAS             |                                         
 | Sample          |N.sample=766345 | Sample size that we are interested in |
 
-The input line should be in /Your-Wokring-directory/pumas/input
+The input line should be in /Your-Wokring-directory-to-input
 
 First, we load the entire dataframe and discard null value by passing in the first parameter
 
 ```
-"/Your-wokring-directory/pumas/input/T0030_pruned.txt"
+"/Your-wokring-directory-to-input/"
 ```
 
 Then, we need beta value, MAF value, se value and sample size:
